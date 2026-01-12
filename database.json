@@ -1,0 +1,12 @@
+{
+"version": 2,
+"lastUpdated": "2024-01-15T12:00:00Z",
+"threats": [
+{
+"url": "https://www.alfabamk.com",
+"type": "malware",
+"severity": "high",
+"description": "malware"
+}
+]
+}
